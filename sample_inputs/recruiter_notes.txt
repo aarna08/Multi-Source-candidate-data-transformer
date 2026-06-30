@@ -1,0 +1,14 @@
+Candidate: Jane Doe
+Spoke with Jane on June 15th - very strong Python and React background.
+She has 7 years of experience in software engineering with a focus on backend systems and ML infrastructure.
+Currently at Acme Corp as a Senior SWE. Looking for Principal / Staff Engineer roles.
+Email: jane.doe@example.com  | Phone: (415) 555-0199
+LinkedIn: https://linkedin.com/in/janedoe
+GitHub: https://github.com/janedoe
+
+Key skills noted: Python, AWS, Docker, Kubernetes, PostgreSQL, Machine Learning, React
+Open to: remote or SF Bay Area
+Salary expectation: $220k-$260k total comp
+Timeline: available in 60 days
+Red flags: none
+Referred by: recruiter@agency.com

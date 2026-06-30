@@ -1,0 +1,102 @@
+{
+  "full_name": "Jane Doe",
+  "emails": [
+    "jane.doe@example.com"
+  ],
+  "phones": [
+    "+14155550199"
+  ],
+  "headline": "Senior Software Engineer",
+  "location": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "links": {
+    "linkedin": "https://linkedin.com/in/janedoe",
+    "github": "https://github.com/janedoe",
+    "portfolio": null,
+    "other": []
+  },
+  "years_experience": null,
+  "skills": [
+    "Python",
+    "React",
+    "AWS",
+    "Docker",
+    "PostgreSQL",
+    "Machine Learning"
+  ],
+  "experience": [
+    {
+      "company": "Acme Corp",
+      "title": "Senior Software Engineer",
+      "start": "2021-03",
+      "end": null,
+      "summary": "Led backend platform team; migrated monolith to microservices cutting p99 latency by 40%."
+    },
+    {
+      "company": "DataBridge Inc",
+      "title": "Software Engineer",
+      "start": "2018-07",
+      "end": "2021-02",
+      "summary": "Built ETL pipelines processing 10M events/day using Spark and Kafka."
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "degree": "B.S.",
+      "field": "Computer Science",
+      "end_year": 2018
+    }
+  ],
+  "overall_confidence": 0.925,
+  "provenance": [
+    {
+      "field": "full_name",
+      "source": "csv",
+      "method": "extracted"
+    },
+    {
+      "field": "emails",
+      "source": "csv",
+      "method": "union"
+    },
+    {
+      "field": "phones",
+      "source": "csv",
+      "method": "union+E164"
+    },
+    {
+      "field": "location",
+      "source": "csv",
+      "method": "best-complete"
+    },
+    {
+      "field": "links",
+      "source": "csv",
+      "method": "union"
+    },
+    {
+      "field": "headline",
+      "source": "ats_json",
+      "method": "extracted"
+    },
+    {
+      "field": "skills",
+      "source": "all-sources",
+      "method": "union+canonicalize"
+    },
+    {
+      "field": "experience",
+      "source": "ats_json",
+      "method": "extracted"
+    },
+    {
+      "field": "education",
+      "source": "ats_json",
+      "method": "extracted"
+    }
+  ]
+}

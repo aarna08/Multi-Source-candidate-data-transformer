@@ -1,0 +1,235 @@
+{
+  "candidate_id": "cand_86e0b9e56c17",
+  "full_name": "Jane Doe",
+  "emails": [
+    "jane.doe@example.com",
+    "recruiter@agency.com"
+  ],
+  "phones": [
+    "+14155550199"
+  ],
+  "location": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "links": {
+    "linkedin": "https://linkedin.com/in/janedoe",
+    "github": "https://github.com/janedoe",
+    "portfolio": null,
+    "other": []
+  },
+  "headline": "Senior Software Engineer",
+  "years_experience": 7.0,
+  "skills": [
+    {
+      "name": "Python",
+      "confidence": 0.8050000000000002,
+      "sources": [
+        "ats_json",
+        "resume",
+        "notes"
+      ]
+    },
+    {
+      "name": "React",
+      "confidence": 0.8050000000000002,
+      "sources": [
+        "ats_json",
+        "resume",
+        "notes"
+      ]
+    },
+    {
+      "name": "AWS",
+      "confidence": 0.8050000000000002,
+      "sources": [
+        "ats_json",
+        "resume",
+        "notes"
+      ]
+    },
+    {
+      "name": "Docker",
+      "confidence": 0.8050000000000002,
+      "sources": [
+        "ats_json",
+        "resume",
+        "notes"
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "confidence": 0.8050000000000002,
+      "sources": [
+        "ats_json",
+        "resume",
+        "notes"
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "confidence": 0.8050000000000002,
+      "sources": [
+        "ats_json",
+        "resume",
+        "notes"
+      ]
+    },
+    {
+      "name": "Kubernetes",
+      "confidence": 0.6500000000000001,
+      "sources": [
+        "resume",
+        "notes"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "confidence": 0.6000000000000001,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "confidence": 0.6000000000000001,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "confidence": 0.6000000000000001,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "GCP",
+      "confidence": 0.6000000000000001,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "Redis",
+      "confidence": 0.6000000000000001,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "MongoDB",
+      "confidence": 0.6000000000000001,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "Apache Spark",
+      "confidence": 0.6000000000000001,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "TensorFlow",
+      "confidence": 0.6000000000000001,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "PyTorch",
+      "confidence": 0.6000000000000001,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "Git",
+      "confidence": 0.6000000000000001,
+      "sources": [
+        "resume"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Acme Corp",
+      "title": "Senior Software Engineer",
+      "start": "2021-03",
+      "end": null,
+      "summary": "Led backend platform team; migrated monolith to microservices cutting p99 latency by 40%."
+    },
+    {
+      "company": "DataBridge Inc",
+      "title": "Software Engineer",
+      "start": "2018-07",
+      "end": "2021-02",
+      "summary": "Built ETL pipelines processing 10M events/day using Spark and Kafka."
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "degree": "B.S.",
+      "field": "Computer Science",
+      "end_year": 2018
+    }
+  ],
+  "provenance": [
+    {
+      "field": "full_name",
+      "source": "csv",
+      "method": "extracted"
+    },
+    {
+      "field": "emails",
+      "source": "csv",
+      "method": "union"
+    },
+    {
+      "field": "phones",
+      "source": "csv",
+      "method": "union+E164"
+    },
+    {
+      "field": "location",
+      "source": "csv",
+      "method": "best-complete"
+    },
+    {
+      "field": "links",
+      "source": "csv",
+      "method": "union"
+    },
+    {
+      "field": "headline",
+      "source": "ats_json",
+      "method": "extracted"
+    },
+    {
+      "field": "years_experience",
+      "source": "notes",
+      "method": "extracted"
+    },
+    {
+      "field": "skills",
+      "source": "all-sources",
+      "method": "union+canonicalize"
+    },
+    {
+      "field": "experience",
+      "source": "ats_json",
+      "method": "extracted"
+    },
+    {
+      "field": "education",
+      "source": "ats_json",
+      "method": "extracted"
+    }
+  ],
+  "overall_confidence": 0.9
+}

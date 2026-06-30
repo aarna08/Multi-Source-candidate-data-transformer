@@ -1,0 +1,9 @@
+pydantic>=2.0
+phonenumbers>=8.13
+python-dateutil>=2.8
+pycountry>=23.12
+PyMuPDF>=1.24          # fitz — PDF text extraction
+requests>=2.31
+click>=8.1
+python-docx>=1.1
+jsonschema>=4.21

@@ -1,0 +1,26 @@
+Jane Doe
+jane.doe@example.com | (415) 555-0199 | San Francisco, CA, USA
+linkedin.com/in/janedoe | github.com/janedoe
+
+SUMMARY
+Results-driven Senior Software Engineer with 7+ years of experience building scalable backend systems and ML infrastructure. Expertise in Python, AWS, and distributed systems.
+
+EXPERIENCE
+
+Senior Software Engineer — Acme Corp, San Francisco, CA                     Mar 2021 - Present
+  • Led migration from monolith to microservices architecture; reduced p99 latency by 40%
+  • Designed real-time feature store serving 50M users using Redis and PostgreSQL
+  • Mentored team of 4 junior engineers
+
+Software Engineer — DataBridge Inc, Austin, TX                               Jul 2018 - Feb 2021
+  • Built ETL pipelines handling 10M events/day with Apache Spark and Kafka
+  • Developed internal ML platform reducing model deployment time from 2 weeks to 1 day
+  • Improved data pipeline reliability from 94% to 99.9% uptime
+
+EDUCATION
+
+Bachelor of Science, Computer Science — UC Berkeley                           2018
+
+SKILLS
+Python, JavaScript, TypeScript, React, Node.js, AWS, GCP, Docker, Kubernetes,
+PostgreSQL, Redis, MongoDB, Apache Spark, Machine Learning, TensorFlow, PyTorch, Git

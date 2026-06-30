@@ -1,0 +1,25 @@
+{
+  "full_name": "Jane Doe",
+  "primary_email": "jane.doe@example.com",
+  "phone": "+14155550199",
+  "skills": [
+    "Python",
+    "React",
+    "AWS",
+    "Docker",
+    "PostgreSQL",
+    "Machine Learning",
+    "Kubernetes",
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "GCP",
+    "Redis",
+    "MongoDB",
+    "Apache Spark",
+    "TensorFlow",
+    "PyTorch",
+    "Git"
+  ],
+  "overall_confidence": 0.9
+}

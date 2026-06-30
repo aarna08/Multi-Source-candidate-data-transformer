@@ -1,0 +1,21 @@
+{
+  "full_name": "Jane Doe",
+  "primary_email": "jane.doe@example.com",
+  "phone": "+14155550199",
+  "location": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "headline": "Senior Software Engineer",
+  "skills": [
+    "Python",
+    "React",
+    "AWS",
+    "Docker",
+    "PostgreSQL",
+    "Machine Learning"
+  ],
+  "top_skill": "Python",
+  "overall_confidence": 0.925
+}

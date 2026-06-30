@@ -1,0 +1,34 @@
+{
+  "applicant_name": "Jane Doe",
+  "contact_email": "jane.doe@example.com",
+  "phone_number": "415-555-0199",
+  "address": "San Francisco, CA, United States",
+  "current_title": "Senior Software Engineer",
+  "linkedin_url": "https://linkedin.com/in/janedoe",
+  "github_url": "https://github.com/janedoe",
+  "skills": ["Python", "React", "AWS", "Docker", "PostgreSQL", "Machine Learning"],
+  "work_experience": [
+    {
+      "company": "Acme Corp",
+      "title": "Senior Software Engineer",
+      "start_date": "2021-03",
+      "end_date": "present",
+      "description": "Led backend platform team; migrated monolith to microservices cutting p99 latency by 40%."
+    },
+    {
+      "company": "DataBridge Inc",
+      "title": "Software Engineer",
+      "start_date": "2018-07",
+      "end_date": "2021-02",
+      "description": "Built ETL pipelines processing 10M events/day using Spark and Kafka."
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "degree": "B.S.",
+      "field_of_study": "Computer Science",
+      "graduation_year": 2018
+    }
+  ]
+}
